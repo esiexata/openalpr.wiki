@@ -13,6 +13,12 @@ root@raspberrypi:/home/pi/openalpr/libraries/tesseract# apt-get install liblepto
 
 baixar e compilar  leptonica 1.75
 
+versao tesseract 3.05-dev funciona com leptonica 1.75
+
+a partir desta versao diz changelog que funciona com cmake
+
+
+
 
 
 
