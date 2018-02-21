@@ -1,3 +1,21 @@
 Welcome to the openalpr wiki!
 https://github.com/tesseract-ocr/tesseract/issues/777
+apt-get install autoconf-archive
+
+
+http://ftp.us.debian.org/debian/pool/main/l/log4cplus/liblog4cplus-1.0-4_1.0.4-1.2_armhf.deb
+
+
+checking for LEPTONICA... no
+configure: error: Leptonica 1.74 or higher is required. Try to install libleptonica-dev package.
+root@raspberrypi:/home/pi/openalpr/libraries/tesseract# apt-get install libleptonica-dev
+
+
+baixar e compilar  leptonica 1.75
+
+
+
+
+
+
 
