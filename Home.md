@@ -18,6 +18,14 @@ versao tesseract 3.05-dev funciona com leptonica 1.75
 a partir desta versao diz changelog que funciona com cmake
 
 
+erro compilar opencv devido ao gcc ser mais moderno que o a aplicacao
+
+ENABLE_PRECOMPILED_HEADERS=OFF.
+
+-DWITH_FFMPEG=OFF para remover compilacao com ffmpeg / erro perto de 27%
+
+
+
 
 
 
