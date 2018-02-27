@@ -4,6 +4,8 @@ apt-get install autoconf-archive
 
 sudo apt install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
 
+apt-get install libcurl4-openssl-dev
+
 
 
 wget http://ftp.us.debian.org/debian/pool/main/l/log4cplus/liblog4cplus-1.0-4_1.0.4-1.2_armhf.deb
