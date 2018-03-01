@@ -18,25 +18,39 @@ root@raspberrypi:/home/pi/openalpr/libraries/tesseract# apt-get install liblepto
 
 
 baixar e compilar  leptonica 1.75
-baixar opencv contrib 3.41
+tesseract 3.05.0 (nao usar ultima versao)
 opencv 3.4
+opencv contrib na mesma versao do opencv
 
+tesseract -v 
 
+tesseract 3.05.00dev
+ leptonica-1.74.1
+  libgif 5.1.4 : libjpeg 6b (libjpeg-turbo 1.5.1) : libpng 1.6.28 : libtiff 4.0.8 : zlib 1.2.8 : libwebp 0.5.2 : libopenjp2 2.1.2
 
-versao 
+versoes
+ 
 tesseract 3.05-dev funciona com leptonica 1.75
 
 a partir desta versao diz changelog que funciona com cmake
 
-
+-------------------------
 erro compilar opencv devido ao gcc ser mais moderno que o a aplicacao
 
 ENABLE_PRECOMPILED_HEADERS=OFF.
-
+--------------------------------
 -DWITH_FFMPEG=OFF para remover compilacao com ffmpeg / erro perto de 27%
 
 
+-----------------------------------------------
+usando openalpr
 
+criar arquivos de conf /etc/openalpr/alprd.conf e openalpr...  
+
+usar stream mjpg com formato http://user:pass@ip:port/cgi-bin/video.cgi?msubmenu=mjpg
+url samsung 6011
+
+-----------------------------------------
 
 
 
